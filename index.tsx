@@ -1,0 +1,1 @@
+// This file is intentionally empty because the site has been converted to a static HTML version in index.html for easier hosting.
